@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "i-spark",
+
+    "public": "public",
+    ...
+  }
+}
